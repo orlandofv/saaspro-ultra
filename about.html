@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <title>About | SaaSPro Ultra</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="assets/css/style.css">    
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <div class="spinner-border" style="width: 4rem; height: 4rem; color: #4361ee;" role="status"></div>
+            <div class="mt-4">
+                <h3 class="fw-bold" style="color: #4361ee;">SaaSPro Ultra</h3>
+                <p class="text-muted mt-2">Loading Premium Experience...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-rocket text-primary me-2"></i>
+                SaaSPro <span class="text-primary">Ultra</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="integrations.html">Integrations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                </ul>
+                
+                <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-outline-light">Sign In</a>
+                    <a href="#" class="btn btn-primary">Start Free Trial</a>
+                </div>
+
+                <div class="search-container ms-3">
+                    <button class="btn btn-outline-light search-toggle" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    
+                    <!-- Search Overlay -->
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-modal">
+                            <div class="search-header">
+                                <h5>Search SaaSPro</h5>
+                                <button class="btn-close btn-close-white" id="closeSearch"></button>
+                            </div>
+                            
+                            <div class="search-input-container">
+                                <input type="text" 
+                                    class="form-control form-control-lg" 
+                                    placeholder="Search features, pricing, docs..."
+                                    id="searchInput">
+                                <button class="btn btn-primary" id="searchButton">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Search Results -->
+                            <div class="search-results" id="searchResults">
+                                <div class="search-suggestions">
+                                    <h6>Popular Searches:</h6>
+                                    <div class="suggestion-tags">
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="pricing">Pricing Plans</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="AI features">AI Features</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="dashboard">Dashboard Demo</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="integrations">Integrations</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="support">Customer Support</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Results will appear here -->
+                                <div class="results-list mt-4" id="resultsList"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-1 fw-900 mb-4" data-aos="fade-up">
+                        Our <span class="text-primary">Story</span>
+                    </h1>
+                    <p class="lead mb-5" data-aos="fade-up" data-aos-delay="200">
+                        Revolutionizing the SaaS industry with cutting-edge AI solutions since 2020
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-8">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="mission-card rounded-4">
+                        <h2 class="display-4 fw-900 mb-4">Our Mission</h2>
+                        <p class="lead mb-4">
+                            To democratize AI-powered automation, making advanced SaaS solutions 
+                            accessible to businesses of all sizes while maintaining enterprise-grade quality.
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-group me-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=40&h=40&fit=crop&crop=face" 
+                                     class="rounded-circle border border-3 border-white" alt="Team">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&w=150&h=150&fit=crop&crop=face" 
+                                     class="rounded-circle border border-3 border-white ms-n2" alt="Team">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&w=40&h=40&fit=crop&crop=face" 
+                                     class="rounded-circle border border-3 border-white ms-n2" alt="Team">
+                            </div>
+                            <span>Join 5,000+ companies trusting SaaSPro</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="p-5">
+                        <h3 class="fw-800 mb-4">Our Vision</h3>
+                        <p class="mb-4">
+                            We envision a future where every business, regardless of size or technical expertise, 
+                            can leverage AI to automate processes, gain insights, and accelerate growth.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                Make AI accessible to everyone
+                            </li>
+                            <li class="mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                Push the boundaries of automation
+                            </li>
+                            <li class="mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                Foster innovation through collaboration
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-opacity-50">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="zoom-in">
+                    <div class="stat-value">5K+</div>
+                    <h6>Companies</h6>
+                    <p class="text-muted mb-0">Trusting our platform</p>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-value">99.9%</div>
+                    <h6>Uptime</h6>
+                    <p class="text-muted mb-0">Service reliability</p>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-value">150+</div>
+                    <h6>Countries</h6>
+                    <p class="text-muted mb-0">Global presence</p>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-value">87%</div>
+                    <h6>ROI</h6>
+                    <p class="text-muted mb-0">Average customer savings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Journey -->
+    <section class="py-8">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Journey</h2>
+                <p class="lead text-muted">From startup to industry leader</p>
+            </div>
+            
+            <div class="journey-timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <span class="timeline-year">2020</span>
+                    <h4 class="fw-700 mb-3">The Beginning</h4>
+                    <p class="mb-0">
+                        Founded with a vision to simplify AI automation for small businesses. 
+                        Secured $2M seed funding from leading tech investors.
+                    </p>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+                    <span class="timeline-year">2021</span>
+                    <h4 class="fw-700 mb-3">First Product Launch</h4>
+                    <p class="mb-0">
+                        Launched SaaSPro v1.0 with basic automation features. 
+                        Reached 1,000 customers within 6 months.
+                    </p>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+                    <span class="timeline-year">2022</span>
+                    <h4 class="fw-700 mb-3">Series A & Expansion</h4>
+                    <p class="mb-0">
+                        Raised $15M Series A funding. Expanded team from 15 to 75 employees. 
+                        Introduced AI analytics and predictive features.
+                    </p>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left" data-aos-delay="600">
+                    <span class="timeline-year">2023</span>
+                    <h4 class="fw-700 mb-3">Global Expansion</h4>
+                    <p class="mb-0">
+                        Opened offices in London and Singapore. Reached 5,000+ customers 
+                        across 150+ countries. Launched SaaSPro Ultra.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="bg-opacity-50">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Values</h2>
+                <p class="lead text-muted">What drives us forward</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card" data-aos="flip-up">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h5 class="fw-700 mb-3">Innovation</h5>
+                    <p class="mb-0">
+                        Constantly pushing boundaries and exploring new technologies to deliver cutting-edge solutions.
+                    </p>
+                </div>
+                
+                <div class="value-card" data-aos="flip-up" data-aos-delay="200">
+                    <div class="value-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h5 class="fw-700 mb-3">Collaboration</h5>
+                    <p class="mb-0">
+                        Working together with our customers and partners to create meaningful impact.
+                    </p>
+                </div>
+                
+                <div class="value-card" data-aos="flip-up" data-aos-delay="400">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h5 class="fw-700 mb-3">Integrity</h5>
+                    <p class="mb-0">
+                        Maintaining transparency and ethical standards in everything we do.
+                    </p>
+                </div>
+                
+                <div class="value-card" data-aos="flip-up" data-aos-delay="600">
+                    <div class="value-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h5 class="fw-700 mb-3">Excellence</h5>
+                    <p class="mb-0">
+                        Striving for perfection in our products, services, and customer experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Gallery -->
+    <section class="py-8">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Spaces</h2>
+                <p class="lead text-muted">Where innovation happens</p>
+            </div>
+            
+            <div class="office-gallery">
+                <div class="office-image" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Headquarters">
+                    <div class="office-overlay">
+                        <h6 class="mb-0">San Francisco HQ</h6>
+                        <small>Innovation Center</small>
+                    </div>
+                </div>
+                
+                <div class="office-image" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="London Office">
+                    <div class="office-overlay">
+                        <h6 class="mb-0">London Office</h6>
+                        <small>EMEA Operations</small>
+                    </div>
+                </div>
+                
+                <div class="office-image" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Singapore Office">
+                    <div class="office-overlay">
+                        <h6 class="mb-0">Singapore Office</h6>
+                        <small>APAC Headquarters</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-dark bg-opacity-50">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h2 class="display-4 fw-900 mb-4">Join Our Journey</h2>
+                    <p class="lead mb-5">
+                        Be part of a team that's shaping the future of AI automation.
+                    </p>
+                    <a href="careers.html" class="btn btn-primary btn-lg px-5">
+                        <i class="fas fa-briefcase me-2"></i>View Careers
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Company Info -->
+                <div class="col-lg-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="200">
+                    <div class="mb-4">
+                        <a class="navbar-brand fw-bold fs-3 mb-3 d-inline-block" href="#">
+                            <i class="fas fa-rocket text-primary me-2"></i>
+                            SaaSPro <span class="text-primary">Ultra</span>
+                        </a>
+                        <p class="text-muted mb-4">
+                            Empowering businesses with AI-driven SaaS solutions since 2020. 
+                            Join thousands of companies that trust us.
+                        </p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="400">
+                    <div class="footer-links">
+                        <h6>Product</h6>
+                        <a href="features.html">Features</a>
+                        <a href="pricing.html">Pricing</a>
+                         <a href="integrations.html">Integrations</a>
+                         <a href="dashboard.html">Dashboard</a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="600">
+                    <div class="footer-links">
+                        <h6>Resources</h6>
+                        <a href="documentation.html">Documentation</a>
+                        <a href="help.html">Help Center</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Community</a>
+                    </div>
+                </div>
+
+                <!-- Company -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="800">
+                    <div class="footer-links">
+                        <h6>Company</h6>
+                        <a href="about.html">About Us</a>
+                        <a href="careers.html">Careers</a>
+                        <a href="press.html">Press</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-2" 
+                     data-aos="fade-up" 
+                     data-aos-delay="1000">
+                    <div class="footer-links">
+                        <h6>Contact</h6>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-envelope me-2"></i> hello@saaspro.com
+                        </p>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-phone me-2"></i> +1 (555) 123-4567
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-5 opacity-25">
+
+            <!-- Bottom Footer -->
+             <!-- Theme Switcher -->
+            <div class="theme-switcher-bottom">
+                <button class="btn theme-btn-floating" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon d-none"></i>
+                </button>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-muted">
+                        © 2025 SaaSPro Ultra. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex flex-wrap justify-content-center justify-content-md-end gap-3">
+                        <a href="terms.html" class="text-muted text-decoration-none small">Privacy Policy</a>
+                        <a href="terms.html" class="text-muted text-decoration-none small">Terms of Service</a>
+                        <a href="terms.html" class="text-muted text-decoration-none small">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Assistant -->
+    <div class="ai-assistant">
+        <button class="btn btn-primary ai-btn" id="aiToggleBtn">
+            <i class="fas fa-robot"></i> AI Assistant
+        </button>
+        <div class="ai-chat-window" id="aiChatWindow">
+            <div class="ai-chat-header">
+                <div class="d-flex align-items-center">
+                    <div class="ai-avatar bg-primary rounded-circle p-2 me-3">
+                        <i class="fas fa-robot text-white"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0">AI Assistant</h6>
+                        <small class="text-muted">Online</small>
+                    </div>
+                </div>
+                <button class="btn btn-sm text-muted ai-close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="ai-chat-body" id="aiChatBody">
+                <div class="ai-message ai-bot">
+                    <p>Hello! I'm your AI assistant. How can I help you today?</p>
+                </div>
+            </div>
+            <div class="ai-chat-input">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Type your message..." id="aiInput">
+                    <button class="btn btn-primary" id="aiSendBtn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-http.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="assets/js/modules/theme-switcher.js"></script>
+    <script src="assets/js/modules/search-system.js"></script>
+    <script src="assets/js/modules/ai-assistant.js"></script>
+    <script src="assets/js/modules/animation-manager.js"></script>
+    <script src="assets/js/modules/navigation-manager.js"></script>
+    <script src="assets/js/modules/form-manager.js"></script>
+    <script src="assets/js/modules/cookie-manager.js"></script>
+    <script src="assets/js/modules/documentation.js"></script>
+    <script src="assets/js/modules/help-center.js"></script>
+    <script src="assets/js/modules/dashboard.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+SaaSPro Ultra - Attribution
+===========================
+
+This template bundle includes custom template files together with third-party
+libraries, fonts, and services. Review the license terms for each dependency
+before redistribution or commercial use.
+
+Project
+-------
+Template name: SaaSPro Ultra
+Type: Premium SaaS HTML template
+Location: Root HTML files plus assets/ directory
+
+Included Third-Party Libraries
+------------------------------
+1. Bootstrap
+   Purpose: Layout, grid, utilities, and UI components
+   Version used in project files: 5.3.0 via CDN
+   Local bundled file note: assets/css/bootstrap.min.css and
+   assets/js/lib/bootstrap.bundle.js reference Bootstrap 5.2.0-beta1
+   License: MIT
+   Website: https://getbootstrap.com/
+
+2. Font Awesome
+   Purpose: Icon set
+   Version used in project files: 6.4.0 via CDN
+   License: Font Awesome Free License
+   Website: https://fontawesome.com/
+
+3. Google Fonts - Inter
+   Purpose: Web typography
+   Source: Google Fonts CDN
+   License: Subject to Google Fonts and the font's upstream license terms
+   Website: https://fonts.google.com/specimen/Inter
+
+4. AOS (Animate On Scroll)
+   Purpose: Scroll-triggered animation effects
+   Source: unpkg CDN
+   License: MIT
+   Website: https://michalsnik.github.io/aos/
+
+5. Prism.js
+   Purpose: Syntax highlighting on documentation-style sections
+   Version used in project files: 1.29.0 via CDN
+   License: MIT
+   Website: https://prismjs.com/
+
+6. particles.js
+   Purpose: Animated particle backgrounds
+   Version bundled locally: 2.0.0
+   Author: Vincent Garreau
+   License: MIT
+   Website: https://github.com/VincentGarreau/particles.js
+   Local files:
+   - assets/js/lib/particles/particles.js
+   - assets/js/lib/particles/particles.min.js
+   - assets/js/lib/particles/LICENSE.md
+
+7. Chart.js
+   Purpose: Dashboard chart rendering
+   Note: Referenced by dashboard module logic as a dependency for chart widgets
+   License: MIT
+   Website: https://www.chartjs.org/
+
+Asset Notes
+-----------
+- Custom CSS, HTML, JavaScript modules, and project images appear to be part of
+  the template bundle itself unless otherwise noted inside the file headers.
+- Replace demo images, logos, contact details, and example business content
+  before production use.
+- Review any external media you add separately; this file covers only the
+  bundled dependencies identified in the repository.
+
+Recommended Distribution Practice
+---------------------------------
+- Keep this attribution file with the distributed bundle.
+- Preserve existing third-party license headers in vendor files.
+- Include the MIT license text where required for redistributed vendor code.
+- Verify commercial usage rights for fonts, icons, and media in your final build.
+
+Prepared from local project files on 2026-03-16.

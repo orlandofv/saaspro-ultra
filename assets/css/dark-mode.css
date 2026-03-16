@@ -1,0 +1,125 @@
+/* Dark Mode by default */
+.dark-mode {
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+.light-mode {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f1f5f9;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Navbar in light mode */
+.light-mode .navbar {
+    background: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.light-mode .navbar-nav .nav-link {
+    color: #1e293b !important;
+}
+
+.light-mode .btn-outline-light {
+    color: #1e293b;
+    border-color: rgba(30, 41, 59, 0.2);
+}
+
+.light-mode .btn-outline-light:hover {
+    background: #1e293b;
+    color: white;
+}
+
+/* Cards in light mode */
+.light-mode .feature-card,
+.light-mode .testimonial-card {
+    background: rgba(0, 0, 0, 0.03);
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+.light-mode .feature-card:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* Text colors in light mode */
+.light-mode .text-muted {
+    color: #64748b !important;
+}
+
+.light-mode .text-gradient-primary {
+    background: linear-gradient(135deg, #4361ee 0%, #7209b7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Badges in light mode */
+.light-mode .badge {
+    background-color: rgba(67, 97, 238, 0.1) !important;
+    color: #4361ee !important;
+    border-color: rgba(67, 97, 238, 0.3) !important;
+}
+
+/* Particles background in light mode */
+.light-mode #particles-js {
+    background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+}
+
+/* AI Assistant in light mode */
+.light-mode .ai-chat-window {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: #1e293b;
+}
+
+.light-mode .ai-chat-header,
+.light-mode .ai-chat-input {
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-mode .ai-response {
+    background: rgba(67, 97, 238, 0.1);
+    border-color: rgba(67, 97, 238, 0.2);
+}
+
+/* Footer in light mode */
+.light-mode footer {
+    background: #f8fafc;
+    color: #1e293b;
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-mode footer a {
+    color: #64748b;
+}
+
+.light-mode footer a:hover {
+    color: #4361ee;
+}
+
+/* Theme toggle button */
+#themeToggle {
+    transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+    transform: rotate(30deg);
+}
+
+/* Smooth transitions */
+.theme-transition * {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                transform 0.3s ease;
+}

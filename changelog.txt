@@ -1,0 +1,84 @@
+SaaSPro Ultra - Changelog
+=========================
+
+All notable template updates are recorded below.
+
+[2.2.0] - 2025-12-15
+--------------------
+Added
+- New 404 page with search and recovery links
+- Expanded downloadable documentation package
+- Search overlay improvements with suggestion states
+
+Improved
+- Mobile navigation interactions and touch support
+- Gradient contrast and dark-mode palette balance
+- Form feedback and visual polish across interactive elements
+- Image loading and frontend performance
+
+Fixed
+- iOS mobile menu closing issue
+- Tablet dashboard responsiveness issues
+- Theme switcher localStorage conflict
+- Community footer link issues
+- Pricing toggle animation glitch
+
+[2.1.0] - 2025-12-10
+--------------------
+Added
+- About page
+- Blog page
+- Careers page
+- Community page
+- Contact page
+
+Improved
+- Animated statistics counters
+- Typography hierarchy and spacing consistency
+- Form validation and accessibility support
+- Mobile form handling and touch targets
+
+[2.0.0] - 2025-12-05
+--------------------
+Added
+- Major template overhaul
+- 15-page structure
+- Admin-style dashboard experience
+- Documentation and help-center pages
+- AI assistant interface
+- Search system and modular JavaScript structure
+
+Improved
+- Bootstrap 5-based frontend system
+- Responsive behavior and browser support
+- Animation system and component consistency
+- Template organization inside assets/
+
+[1.1.0] - 2025-11-20
+--------------------
+Added
+- Pricing page enhancements
+- Testimonials carousel behavior
+- Basic form validation
+
+Improved
+- Mobile navigation
+- Image loading
+- SEO meta coverage
+
+[1.0.0] - 2025-11-15
+--------------------
+Initial release of the SaaSPro Ultra HTML template.
+
+Current bundle snapshot
+-----------------------
+- 16 HTML pages in the root project directory
+- Shared assets in assets/css, assets/js, assets/images, and assets/docs
+- Demo documentation files available in assets/docs
+
+Source note
+-----------
+This text version was prepared from the existing changelog.md included in the
+project so the bundle contains a plain-text changelog alongside the Markdown one.
+
+Prepared on 2026-03-16.

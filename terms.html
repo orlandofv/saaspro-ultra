@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <title>Terms | SaaSPro Ultra</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="assets/css/style.css">    
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <div class="spinner-border" style="width: 4rem; height: 4rem; color: #4361ee;" role="status"></div>
+            <div class="mt-4">
+                <h3 class="fw-bold" style="color: #4361ee;">SaaSPro Ultra</h3>
+                <p class="text-muted mt-2">Loading Premium Experience...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-rocket text-primary me-2"></i>
+                SaaSPro <span class="text-primary">Ultra</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="integrations.html">Integrations</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                </ul>
+                
+                <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-outline-light">Sign In</a>
+                    <a href="#" class="btn btn-primary">Start Free Trial</a>
+                </div>
+
+                <div class="search-container ms-3">
+                    <button class="btn btn-outline-light search-toggle" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    
+                    <!-- Search Overlay -->
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-modal">
+                            <div class="search-header">
+                                <h5>Search SaaSPro</h5>
+                                <button class="btn-close btn-close-white" id="closeSearch"></button>
+                            </div>
+                            
+                            <div class="search-input-container">
+                                <input type="text" 
+                                    class="form-control form-control-lg" 
+                                    placeholder="Search features, pricing, docs..."
+                                    id="searchInput">
+                                <button class="btn btn-primary" id="searchButton">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Search Results -->
+                            <div class="search-results" id="searchResults">
+                                <div class="search-suggestions">
+                                    <h6>Popular Searches:</h6>
+                                    <div class="suggestion-tags">
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="pricing">Pricing Plans</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="AI features">AI Features</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="dashboard">Dashboard Demo</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="integrations">Integrations</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="support">Customer Support</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Results will appear here -->
+                                <div class="results-list mt-4" id="resultsList"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="legal-hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-1 fw-900 mb-4" data-aos="fade-up">
+                        Privacy Policy
+                    </h1>
+                    <p class="lead" data-aos="fade-up" data-aos-delay="200">
+                        Last updated: December 2024
+                        <span class="update-badge">Updated</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal Content -->
+    <section class="py-8">
+        <div class="container legal-container">
+            <div class="row">
+                <!-- Navigation Sidebar -->
+                <div class="col-lg-3 d-none d-lg-block" data-aos="fade-right">
+                    <div class="legal-nav">
+                        <h6 class="fw-700 mb-3">Table of Contents</h6>
+                        <ul>
+                            <li><a href="#introduction" class="active">Introduction</a></li>
+                            <li><a href="#data-collection">Data Collection</a></li>
+                            <li><a href="#data-use">How We Use Data</a></li>
+                            <li><a href="#data-sharing">Data Sharing</a></li>
+                            <li><a href="#security">Security Measures</a></li>
+                            <li><a href="#rights">Your Rights</a></li>
+                            <li><a href="#cookies">Cookies</a></li>
+                            <li><a href="#changes">Policy Changes</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Main Content -->
+                <div class="col-lg-9" data-aos="fade-up">
+                    <div class="legal-content">
+                        <!-- Introduction -->
+                        <section id="introduction" class="legal-section">
+                            <h2>1. Introduction</h2>
+                            <p>
+                                At SaaSPro Ultra, we take your privacy seriously. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our AI automation platform and services.
+                            </p>
+                            <p>
+                                We are committed to protecting your personal data and your right to privacy. If you have any questions or concerns about this policy, or our practices with regards to your personal information, please contact us at privacy@saaspro.com.
+                            </p>
+                            <div class="info-box">
+                                <strong>Key Points:</strong>
+                                <ul class="mb-0 mt-2">
+                                    <li>We never sell your personal data</li>
+                                    <li>You control your data and privacy settings</li>
+                                    <li>Enterprise-grade security protects your information</li>
+                                    <li>Transparent about data practices</li>
+                                </ul>
+                            </div>
+                        </section>
+                        
+                        <!-- Data Collection -->
+                        <section id="data-collection" class="legal-section">
+                            <h2>2. Data We Collect</h2>
+                            <p>We collect information that you provide directly to us, as well as information automatically collected through your use of our services.</p>
+                            
+                            <h5>Information You Provide:</h5>
+                            <ul>
+                                <li>Account information (name, email, company)</li>
+                                <li>Payment information (processed securely by third-party providers)</li>
+                                <li>Communication data (support requests, feedback)</li>
+                                <li>Content you upload or create within our platform</li>
+                            </ul>
+                            
+                            <h5>Automatically Collected Information:</h5>
+                            <ul>
+                                <li>Device and usage data (IP address, browser type)</li>
+                                <li>Log data (access times, features used)</li>
+                                <li>Cookies and similar technologies</li>
+                                <li>Performance metrics and error reports</li>
+                            </ul>
+                            
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Data Type</th>
+                                        <th>Purpose</th>
+                                        <th>Retention Period</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Account Data</td>
+                                        <td>Service delivery, authentication</td>
+                                        <td>Until account deletion</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Usage Data</td>
+                                        <td>Improving services, analytics</td>
+                                        <td>24 months</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Payment Data</td>
+                                        <td>Transaction processing</td>
+                                        <td>7 years (legal requirement)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </section>
+                        
+                        <!-- How We Use Data -->
+                        <section id="data-use" class="legal-section">
+                            <h2>3. How We Use Your Data</h2>
+                            <p>We use your information for legitimate business purposes, including:</p>
+                            <ul>
+                                <li>Providing and maintaining our services</li>
+                                <li>Processing transactions and sending confirmations</li>
+                                <li>Sending technical notices, updates, and support messages</li>
+                                <li>Responding to your comments and questions</li>
+                                <li>Developing new features and improving our services</li>
+                                <li>Monitoring and analyzing usage trends</li>
+                                <li>Personalizing your experience</li>
+                                <li>Ensuring security and preventing fraud</li>
+                            </ul>
+                        </section>
+                        
+                        <!-- Data Sharing -->
+                        <section id="data-sharing" class="legal-section">
+                            <h2>4. Data Sharing & Disclosure</h2>
+                            <p>We only share your information in the following circumstances:</p>
+                            
+                            <h5>Service Providers:</h5>
+                            <p>We may share your data with trusted third-party service providers who assist us in operating our platform, such as:</p>
+                            <ul>
+                                <li>Cloud hosting providers (AWS, Google Cloud)</li>
+                                <li>Payment processors (Stripe, PayPal)</li>
+                                <li>Customer support platforms</li>
+                                <li>Analytics and monitoring tools</li>
+                            </ul>
+                            
+                            <h5>Legal Requirements:</h5>
+                            <p>We may disclose your information if required by law or in response to valid requests by public authorities.</p>
+                            
+                            <h5>Business Transfers:</h5>
+                            <p>In connection with any merger, sale of company assets, or acquisition, your information may be transferred as a business asset.</p>
+                        </section>
+                        
+                        <!-- Security -->
+                        <section id="security" class="legal-section">
+                            <h2>5. Security Measures</h2>
+                            <p>We implement appropriate technical and organizational security measures to protect your data:</p>
+                            <ul>
+                                <li>End-to-end encryption for sensitive data</li>
+                                <li>Regular security audits and penetration testing</li>
+                                <li>Multi-factor authentication for all accounts</li>
+                                <li>SOC 2 Type II compliance</li>
+                                <li>GDPR and CCPA compliant</li>
+                                <li>Regular employee security training</li>
+                            </ul>
+                        </section>
+                        
+                        <!-- Your Rights -->
+                        <section id="rights" class="legal-section">
+                            <h2>6. Your Data Rights</h2>
+                            <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+                            
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-dark bg-opacity-50 rounded">
+                                        <h6><i class="fas fa-eye me-2"></i>Access</h6>
+                                        <p class="small mb-0">Request access to your personal data</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-dark bg-opacity-50 rounded">
+                                        <h6><i class="fas fa-edit me-2"></i>Correction</h6>
+                                        <p class="small mb-0">Request correction of inaccurate data</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-dark bg-opacity-50 rounded">
+                                        <h6><i class="fas fa-trash me-2"></i>Deletion</h6>
+                                        <p class="small mb-0">Request deletion of your data</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-dark bg-opacity-50 rounded">
+                                        <h6><i class="fas fa-ban me-2"></i>Restriction</h6>
+                                        <p class="small mb-0">Request restriction of processing</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <p class="mt-4">
+                                To exercise these rights, contact us at privacy@saaspro.com. We will respond within 30 days.
+                            </p>
+                        </section>
+                        
+                        <!-- Cookies -->
+                        <section id="cookies" class="legal-section">
+                            <h2>7. Cookies & Tracking</h2>
+                            <p>We use cookies and similar tracking technologies to enhance your experience:</p>
+                            
+                            <div class="cookie-settings">
+                                <h5>Cookie Preferences</h5>
+                                <p>Manage your cookie settings below:</p>
+                                
+                                <div class="cookie-toggle">
+                                    <div>
+                                        <h6 class="mb-1">Essential Cookies</h6>
+                                        <p class="small mb-0 text-muted">Required for basic functionality</p>
+                                    </div>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" checked disabled>
+                                    </div>
+                                </div>
+                                
+                                <div class="cookie-toggle">
+                                    <div>
+                                        <h6 class="mb-1">Analytics Cookies</h6>
+                                        <p class="small mb-0 text-muted">Help us improve our services</p>
+                                    </div>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" id="analyticsCookies" checked>
+                                    </div>
+                                </div>
+                                
+                                <div class="cookie-toggle">
+                                    <div>
+                                        <h6 class="mb-1">Marketing Cookies</h6>
+                                        <p class="small mb-0 text-muted">Personalized advertising</p>
+                                    </div>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" id="marketingCookies">
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        
+                        <!-- Changes -->
+                        <section id="changes" class="legal-section">
+                            <h2>8. Policy Changes</h2>
+                            <p>
+                                We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last updated" date.
+                            </p>
+                            <p>
+                                We encourage you to review this privacy policy periodically to stay informed about how we are protecting your information.
+                            </p>
+                        </section>
+                        
+                        <!-- Contact -->
+                        <section id="contact" class="legal-section">
+                            <h2>9. Contact Us</h2>
+                            <p>If you have questions or concerns about this privacy policy, please contact us:</p>
+                            
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p>
+                                        <strong>Data Protection Officer:</strong><br>
+                                        Privacy Team<br>
+                                        SaaSPro Ultra Inc.<br>
+                                        123 Tech Street<br>
+                                        San Francisco, CA 94107
+                                    </p>
+                                </div>
+                                <div class="col-md-6">
+                                    <p>
+                                        <strong>Contact:</strong><br>
+                                        Email: privacy@saaspro.com<br>
+                                        Phone: +1 (555) 123-4567<br>
+                                        Support: support@saaspro.com
+                                    </p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Company Info -->
+                <div class="col-lg-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="200">
+                    <div class="mb-4">
+                        <a class="navbar-brand fw-bold fs-3 mb-3 d-inline-block" href="#">
+                            <i class="fas fa-rocket text-primary me-2"></i>
+                            SaaSPro <span class="text-primary">Ultra</span>
+                        </a>
+                        <p class="text-muted mb-4">
+                            Empowering businesses with AI-driven SaaS solutions since 2020. 
+                            Join thousands of companies that trust us.
+                        </p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="400">
+                    <div class="footer-links">
+                        <h6>Product</h6>
+                        <a href="features.html">Features</a>
+                        <a href="pricing.html">Pricing</a>
+                         <a href="integrations.html">Integrations</a>
+                         <a href="dashboard.html">Dashboard</a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="600">
+                    <div class="footer-links">
+                        <h6>Resources</h6>
+                        <a href="documentation.html">Documentation</a>
+                        <a href="help.html">Help Center</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Community</a>
+                    </div>
+                </div>
+
+                <!-- Company -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="800">
+                    <div class="footer-links">
+                        <h6>Company</h6>
+                        <a href="about.html">About Us</a>
+                        <a href="careers.html">Careers</a>
+                        <a href="press.html">Press</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-2" 
+                     data-aos="fade-up" 
+                     data-aos-delay="1000">
+                    <div class="footer-links">
+                        <h6>Contact</h6>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-envelope me-2"></i> hello@saaspro.com
+                        </p>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-phone me-2"></i> +1 (555) 123-4567
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-5 opacity-25">
+
+            <!-- Bottom Footer -->
+             <!-- Theme Switcher -->
+            <div class="theme-switcher-bottom">
+                <button class="btn theme-btn-floating" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon d-none"></i>
+                </button>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-muted">
+                        © 2025 SaaSPro Ultra. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex flex-wrap justify-content-center justify-content-md-end gap-3">
+                        <a href="terms.html" class="text-muted text-decoration-none small">Privacy Policy</a>
+                        <a href="terms.html" class="text-muted text-decoration-none small">Terms of Service</a>
+                        <a href="terms.html" class="text-muted text-decoration-none small">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Assistant -->
+    <div class="ai-assistant">
+        <button class="btn btn-primary ai-btn" id="aiToggleBtn">
+            <i class="fas fa-robot"></i> AI Assistant
+        </button>
+        <div class="ai-chat-window" id="aiChatWindow">
+            <div class="ai-chat-header">
+                <div class="d-flex align-items-center">
+                    <div class="ai-avatar bg-primary rounded-circle p-2 me-3">
+                        <i class="fas fa-robot text-white"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0">AI Assistant</h6>
+                        <small class="text-muted">Online</small>
+                    </div>
+                </div>
+                <button class="btn btn-sm text-muted ai-close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="ai-chat-body" id="aiChatBody">
+                <div class="ai-message ai-bot">
+                    <p>Hello! I'm your AI assistant. How can I help you today?</p>
+                </div>
+            </div>
+            <div class="ai-chat-input">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Type your message..." id="aiInput">
+                    <button class="btn btn-primary" id="aiSendBtn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-http.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="assets/js/modules/theme-switcher.js"></script>
+    <script src="assets/js/modules/search-system.js"></script>
+    <script src="assets/js/modules/ai-assistant.js"></script>
+    <script src="assets/js/modules/animation-manager.js"></script>
+    <script src="assets/js/modules/navigation-manager.js"></script>
+    <script src="assets/js/modules/form-manager.js"></script>
+    <script src="assets/js/modules/cookie-manager.js"></script>
+    <script src="assets/js/modules/documentation.js"></script>
+    <script src="assets/js/modules/help-center.js"></script>
+    <script src="assets/js/modules/dashboard.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 1000,
+                once: true
+            });
+            
+            // Smooth scroll for table of contents
+            document.querySelectorAll('.legal-nav a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        // Update active state
+                        document.querySelectorAll('.legal-nav a').forEach(a => {
+                            a.classList.remove('active');
+                        });
+                        this.classList.add('active');
+                        
+                        // Scroll to section
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Cookie settings
+            const analyticsCookies = document.getElementById('analyticsCookies');
+            const marketingCookies = document.getElementById('marketingCookies');
+            
+            // Load saved preferences
+            const savedAnalytics = localStorage.getItem('analyticsCookies') !== 'false';
+            const savedMarketing = localStorage.getItem('marketingCookies') === 'true';
+            
+            analyticsCookies.checked = savedAnalytics;
+            marketingCookies.checked = savedMarketing;
+            
+            // Save preferences
+            analyticsCookies.addEventListener('change', function() {
+                localStorage.setItem('analyticsCookies', this.checked);
+            });
+            
+            marketingCookies.addEventListener('change', function() {
+                localStorage.setItem('marketingCookies', this.checked);
+            });
+            
+            // Highlight current section on scroll
+            const sections = document.querySelectorAll('.legal-section');
+            const navLinks = document.querySelectorAll('.legal-nav a');
+            
+            window.addEventListener('scroll', function() {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

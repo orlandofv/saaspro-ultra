@@ -1,0 +1,145 @@
+SaaSPro Ultra - Documentation
+=============================
+
+Overview
+--------
+SaaSPro Ultra is a multi-page SaaS HTML template built for product marketing,
+dashboard previews, documentation, blog, community, careers, and support-style
+pages. The bundle is static HTML, CSS, JavaScript, and image assets, so there
+is no build step required for basic use.
+
+Root Pages
+----------
+- index.html
+- about.html
+- blog.html
+- careers.html
+- community.html
+- contact.html
+- dashboard.html
+- documentation.html
+- features.html
+- help.html
+- integrations.html
+- pricing.html
+- press.html
+- terms.html
+- testimonials.html
+- 404.html
+
+Folder Structure
+----------------
+- assets/css/        Core styles, page styles, themes, animations
+- assets/js/         App entry point plus feature modules
+- assets/images/     Logo, preview artwork, and demo imagery
+- assets/docs/       Bundled document exports
+- assets/js/lib/     Vendor libraries included locally
+
+Quick Start
+-----------
+1. Open the project folder.
+2. Launch index.html in a browser.
+3. Edit HTML files to update page content.
+4. Update CSS variables and theme files for branding.
+5. Replace demo images and placeholder business copy.
+6. Test navigation, forms, dark/light mode, and responsive layouts.
+
+Main Features
+-------------
+- Multi-page SaaS marketing layout
+- Dark and light theme behavior
+- Glassmorphism-inspired sections and cards
+- Particle background effects
+- Search overlay and navigation helpers
+- Documentation-style page with sidebar navigation
+- Dashboard preview with chart hooks and live-update placeholders
+- Form handling, cookie utilities, and animation modules
+
+Important Files
+---------------
+- assets/css/style.css
+  Main shared styling for the template.
+
+- assets/css/theme.css
+  Theme-related styling and shared presentation rules.
+
+- assets/css/gradients.css
+  Gradient variables and visual accent definitions.
+
+- assets/css/responsive.css
+  Responsive layout adjustments.
+
+- assets/js/main.js
+  Main application bootstrapper that initializes shared modules.
+
+- assets/js/modules/theme-switcher.js
+  Theme switching behavior.
+
+- assets/js/modules/search-system.js
+  Search overlay interactions and search data.
+
+- assets/js/modules/documentation.js
+  Documentation page sidebar, code-copy, and hash navigation logic.
+
+- assets/js/modules/dashboard.js
+  Dashboard interactions and chart initialization hooks.
+
+Customization Guide
+-------------------
+Branding
+- Replace logo files in assets/images/.
+- Update company name, CTA text, footer details, and contact details in each
+  HTML page.
+
+Colors
+- Start with assets/css/gradients.css and related theme files.
+- Search for CSS custom properties under :root to update primary colors.
+
+Typography
+- The pages load Inter from Google Fonts.
+- Update the Google Fonts link tags in the HTML pages if you want a different
+  font family.
+
+Content
+- The template ships with demo SaaS copy and placeholder examples.
+- Review all product claims, metrics, pricing, legal copy, and support details
+  before publishing.
+
+JavaScript
+- Shared app startup happens in assets/js/main.js.
+- Page-specific modules activate only when their page containers are present.
+- Some modules contain placeholder demo logic and should be completed if you
+  want production-grade application behavior.
+
+Dependency Notes
+----------------
+The template references these major frontend libraries:
+- Bootstrap
+- Font Awesome
+- Google Fonts (Inter)
+- AOS
+- Prism.js
+- particles.js
+- Chart.js (expected by dashboard logic)
+
+Please review ATTRINUITION.txt for attribution and licensing notes.
+
+Production Checklist
+--------------------
+- Replace all placeholder branding and email addresses
+- Confirm every external CDN dependency you want to keep using
+- Minify and optimize custom assets if needed
+- Validate forms and any integrations you add
+- Test desktop, tablet, and mobile layouts
+- Test dark/light theme persistence
+- Review accessibility, privacy, and legal content
+
+Support Files Included
+----------------------
+- changelog.md
+- changelog.txt
+- documentation.html
+- assets/docs/SaaSPro Utrla documentation.pdf
+- assets/docs/SaaSPro Utrla documentation.odt
+
+Prepared from the local project bundle on 2026-03-16.

@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <title>Press | SaaSPro Ultra</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="assets/css/style.css">    
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <div class="spinner-border" style="width: 4rem; height: 4rem; color: #4361ee;" role="status"></div>
+            <div class="mt-4">
+                <h3 class="fw-bold" style="color: #4361ee;">SaaSPro Ultra</h3>
+                <p class="text-muted mt-2">Loading Premium Experience...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-rocket text-primary me-2"></i>
+                SaaSPro <span class="text-primary">Ultra</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="integrations.html">Integrations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                </ul>
+                
+                <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-outline-light">Sign In</a>
+                    <a href="#" class="btn btn-primary">Start Free Trial</a>
+                </div>
+
+                <div class="search-container ms-3">
+                    <button class="btn btn-outline-light search-toggle" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    
+                    <!-- Search Overlay -->
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-modal">
+                            <div class="search-header">
+                                <h5>Search SaaSPro</h5>
+                                <button class="btn-close btn-close-white" id="closeSearch"></button>
+                            </div>
+                            
+                            <div class="search-input-container">
+                                <input type="text" 
+                                    class="form-control form-control-lg" 
+                                    placeholder="Search features, pricing, docs..."
+                                    id="searchInput">
+                                <button class="btn btn-primary" id="searchButton">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Search Results -->
+                            <div class="search-results" id="searchResults">
+                                <div class="search-suggestions">
+                                    <h6>Popular Searches:</h6>
+                                    <div class="suggestion-tags">
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="pricing">Pricing Plans</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="AI features">AI Features</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="dashboard">Dashboard Demo</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="integrations">Integrations</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="support">Customer Support</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Results will appear here -->
+                                <div class="results-list mt-4" id="resultsList"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="press-hero">
+        <div class="container press-hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-1 fw-900 mb-4" data-aos="fade-up">
+                        Press & Media
+                    </h1>
+                    <p class="lead mb-5" data-aos="fade-up" data-aos-delay="200">
+                        Latest news, press releases, and media resources about SaaSPro Ultra
+                    </p>
+                    <a href="#media-kit" class="btn btn-primary btn-lg px-5" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fas fa-download me-2"></i>Download Media Kit
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Kit -->
+    <section id="media-kit" class="py-8">
+        <div class="container">
+            <div class="media-kit" data-aos="fade-up">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="display-4 fw-900 mb-3">Media Kit</h2>
+                        <p class="lead mb-0">
+                            Everything you need to write about SaaSPro Ultra. Download logos, product screenshots, 
+                            executive bios, and brand guidelines.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <button class="btn btn-light btn-lg" onclick="downloadAll()">
+                            <i class="fas fa-download me-2"></i>Download All
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="kit-downloads">
+                    <div class="download-card" data-aos="zoom-in">
+                        <div class="download-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h5 class="fw-700 mb-2">Brand Assets</h5>
+                        <p class="text-muted small mb-3">Logos, colors, typography</p>
+                        <button class="btn btn-outline-primary btn-sm" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#brandModal">
+                            Download
+                        </button>
+                    </div>
+                    
+                    <div class="download-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="download-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h5 class="fw-700 mb-2">Product Screenshots</h5>
+                        <p class="text-muted small mb-3">High-resolution images</p>
+                        <button class="btn btn-outline-primary btn-sm" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#screenshotsModal">
+                            Download
+                        </button>
+                    </div>
+                    
+                    <div class="download-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="download-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h5 class="fw-700 mb-2">Executive Bios</h5>
+                        <p class="text-muted small mb-3">Team photos & bios</p>
+                        <button class="btn btn-outline-primary btn-sm" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#biosModal">
+                            Download
+                        </button>
+                    </div>
+                    
+                    <div class="download-card" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="download-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h5 class="fw-700 mb-2">Fact Sheet</h5>
+                        <p class="text-muted small mb-3">Company overview</p>
+                        <button class="btn btn-outline-primary btn-sm" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#factsheetModal">
+                            Download
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press Releases -->
+    <section class="press-releases">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Press Releases</h2>
+                <p class="lead text-muted">Official announcements from SaaSPro Ultra</p>
+            </div>
+            
+            <div class="press-list">
+                <!-- Press Release 1 -->
+                <div class="press-card" data-aos="fade-up">
+                    <div class="press-date">
+                        <span class="date-badge">Dec 15, 2024</span>
+                    </div>
+                    <div class="press-content">
+                        <h4 class="fw-700">SaaSPro Ultra Raises $50M Series B Funding</h4>
+                        <p class="text-muted mb-3">
+                            Leading AI automation platform secures funding from Sequoia Capital and Accel 
+                            to accelerate global expansion and product development.
+                        </p>
+                        <div class="press-tags">
+                            <span class="press-tag">Funding</span>
+                            <span class="press-tag">Business</span>
+                            <span class="press-tag">AI</span>
+                        </div>
+                        <div class="press-links">
+                            <a href="#" class="btn btn-sm btn-outline-primary me-2" 
+                               data-bs-toggle="modal" 
+                               data-bs-target="#pressModal1">
+                                <i class="fas fa-newspaper me-1"></i>Read More
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline-light">
+                                <i class="fas fa-download me-1"></i>PDF Version
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Press Release 2 -->
+                <div class="press-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="press-date">
+                        <span class="date-badge">Nov 28, 2024</span>
+                    </div>
+                    <div class="press-content">
+                        <h4 class="fw-700">Introducing AI Co-Pilot for Business Automation</h4>
+                        <p class="text-muted mb-3">
+                            SaaSPro Ultra launches revolutionary AI assistant that learns from user behavior 
+                            to automate complex business workflows with 95% accuracy.
+                        </p>
+                        <div class="press-tags">
+                            <span class="press-tag">Product Launch</span>
+                            <span class="press-tag">AI</span>
+                            <span class="press-tag">Innovation</span>
+                        </div>
+                        <div class="press-links">
+                            <a href="#" class="btn btn-sm btn-outline-primary me-2"
+                               data-bs-toggle="modal" 
+                               data-bs-target="#pressModal2">
+                                <i class="fas fa-newspaper me-1"></i>Read More
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline-light">
+                                <i class="fas fa-download me-1"></i>PDF Version
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Press Release 3 -->
+                <div class="press-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="press-date">
+                        <span class="date-badge">Oct 10, 2024</span>
+                    </div>
+                    <div class="press-content">
+                        <h4 class="fw-700">Achieves SOC 2 Type II Compliance</h4>
+                        <p class="text-muted mb-3">
+                            SaaSPro Ultra completes rigorous security audit, achieving SOC 2 Type II compliance, 
+                            reinforcing commitment to enterprise-grade security.
+                        </p>
+                        <div class="press-tags">
+                            <span class="press-tag">Security</span>
+                            <span class="press-tag">Compliance</span>
+                            <span class="press-tag">Enterprise</span>
+                        </div>
+                        <div class="press-links">
+                            <a href="#" class="btn btn-sm btn-outline-primary me-2"
+                               data-bs-toggle="modal" 
+                               data-bs-target="#pressModal3">
+                                <i class="fas fa-newspaper me-1"></i>Read More
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline-light">
+                                <i class="fas fa-download me-1"></i>PDF Version
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary">
+                    <i class="fas fa-history me-2"></i>View All Press Releases
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- In the News -->
+    <section class="in-the-news bg-opacity-50">
+        <div class="container">
+            <div class="section-title">
+                <h2>In the News</h2>
+                <p class="lead text-muted">What media is saying about us</p>
+            </div>
+            
+            <div class="news-grid">
+                <!-- News 1 -->
+                <div class="news-card" data-aos="zoom-in">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="TechCrunch Feature">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-source">
+                            <i class="fas fa-newspaper"></i>
+                            TechCrunch
+                        </div>
+                        <h5 class="fw-700 mb-2">"SaaSPro Ultra is Redefining Business Automation"</h5>
+                        <p class="text-muted small">
+                            The AI-powered platform is helping businesses automate workflows with unprecedented accuracy.
+                        </p>
+                        <a href="#" class="btn btn-link text-primary p-0 mt-2">Read Article →</a>
+                    </div>
+                </div>
+                
+                <!-- News 2 -->
+                <div class="news-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Forbes Feature">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-source">
+                            <i class="fas fa-newspaper"></i>
+                            Forbes
+                        </div>
+                        <h5 class="fw-700 mb-2">"The Future of SaaS: AI-Driven Automation"</h5>
+                        <p class="text-muted small">
+                            How SaaSPro Ultra is leading the charge in intelligent business automation.
+                        </p>
+                        <a href="#" class="btn btn-link text-primary p-0 mt-2">Read Article →</a>
+                    </div>
+                </div>
+                
+                <!-- News 3 -->
+                <div class="news-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Business Insider Feature">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-source">
+                            <i class="fas fa-newspaper"></i>
+                            Business Insider
+                        </div>
+                        <h5 class="fw-700 mb-2">"Startup to Watch: SaaSPro's Rapid Growth"</h5>
+                        <p class="text-muted small">
+                            From 0 to 5,000 customers in 3 years - the SaaSPro Ultra success story.
+                        </p>
+                        <a href="#" class="btn btn-link text-primary p-0 mt-2">Read Article →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Recognition -->
+    <section class="awards-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Awards & Recognition</h2>
+                <p class="lead text-muted">Industry recognition for our innovation</p>
+            </div>
+            
+            <div class="awards-grid">
+                <div class="award-card" data-aos="flip-up">
+                    <div class="award-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h5 class="fw-700 mb-2">2024 AI Innovation Award</h5>
+                    <p class="text-muted small mb-0">TechCrunch Disrupt</p>
+                </div>
+                
+                <div class="award-card" data-aos="flip-up" data-aos-delay="200">
+                    <div class="award-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h5 class="fw-700 mb-2">Best SaaS Platform 2024</h5>
+                    <p class="text-muted small mb-0">SaaS Awards</p>
+                </div>
+                
+                <div class="award-card" data-aos="flip-up" data-aos-delay="400">
+                    <div class="award-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h5 class="fw-700 mb-2">Fastest Growing Startup</h5>
+                    <p class="text-muted small mb-0">Forbes 30 Under 30</p>
+                </div>
+                
+                <div class="award-card" data-aos="flip-up" data-aos-delay="600">
+                    <div class="award-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h5 class="fw-700 mb-2">Customer Excellence Award</h5>
+                    <p class="text-muted small mb-0">G2 Crowd</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press Contacts -->
+    <section class="press-contacts">
+        <div class="container">
+            <div class="section-title">
+                <h2>Press Contacts</h2>
+                <p class="lead text-muted">Get in touch with our media team</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-person" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&w=150&h=150&fit=crop&crop=face" 
+                         class="contact-avatar" alt="Sarah Johnson">
+                    <h5 class="fw-700 mb-2">Sarah Johnson</h5>
+                    <p class="text-muted mb-2">Head of Communications</p>
+                    <p class="mb-3">
+                        <small>General press inquiries, executive interviews</small>
+                    </p>
+                    <a href="mailto:press@saaspro.com" class="btn btn-sm btn-outline-primary">
+                        press@saaspro.com
+                    </a>
+                </div>
+                
+                <div class="contact-person" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=150&h=150&fit=crop&crop=face" 
+                         class="contact-avatar" alt="Michael Chen">
+                    <h5 class="fw-700 mb-2">Michael Chen</h5>
+                    <p class="text-muted mb-2">PR Manager</p>
+                    <p class="mb-3">
+                        <small>Product announcements, tech media</small>
+                    </p>
+                    <a href="mailto:pr@saaspro.com" class="btn btn-sm btn-outline-primary">
+                        pr@saaspro.com
+                    </a>
+                </div>
+                
+                <div class="contact-person" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&w=150&h=150&fit=crop&crop=face" 
+                         class="contact-avatar" alt="Emma Rodriguez">
+                    <h5 class="fw-700 mb-2">Emma Rodriguez</h5>
+                    <p class="text-muted mb-2">Media Relations</p>
+                    <p class="mb-3">
+                        <small>Analyst relations, industry reports</small>
+                    </p>
+                    <a href="tel:+15551234567" class="btn btn-sm btn-outline-primary">
+                        +1 (555) 123-4567
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press Release Modals -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="pressModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content modal-press">
+                <div class="modal-header">
+                    <h5 class="modal-title">SaaSPro Ultra Raises $50M Series B Funding</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-4">
+                        <span class="badge bg-primary me-2">Funding</span>
+                        <span class="badge bg-primary me-2">Business</span>
+                        <span class="text-muted">December 15, 2024</span>
+                    </div>
+                    
+                    <p><strong>SAN FRANCISCO</strong> - SaaSPro Ultra, the leading AI-powered automation platform, today announced it has raised $50 million in Series B funding led by Sequoia Capital with participation from Accel and existing investors.</p>
+                    
+                    <p>The new capital will be used to accelerate product development, expand the company's global footprint, and double its engineering team over the next 12 months. The funding round values SaaSPro Ultra at $500 million.</p>
+                    
+                    <blockquote class="blockquote my-4 p-4 bg-dark bg-opacity-25 border-start border-3 border-primary">
+                        <p>"This funding validates our vision of making AI automation accessible to every business. We're building the operating system for the AI-powered enterprise."</p>
+                        <footer class="blockquote-footer mt-2">Alex Johnson, CEO of SaaSPro Ultra</footer>
+                    </blockquote>
+                    
+                    <p>The company has experienced 300% year-over-year growth and now serves over 5,000 customers across 150 countries. Recent product innovations include the AI Co-Pilot feature, which has reduced manual workflow time by 87% for enterprise customers.</p>
+                    
+                    <h6 class="mt-4">About SaaSPro Ultra</h6>
+                    <p>SaaSPro Ultra is an AI-powered automation platform that helps businesses streamline operations, gain insights, and accelerate growth through intelligent workflow automation and predictive analytics.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">
+                        <i class="fas fa-download me-2"></i>Download Press Release
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Media Kit Modals -->
+    <div class="modal fade" id="brandModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content modal-press">
+                <div class="modal-header">
+                    <h5 class="modal-title">Brand Assets Download</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Download our complete brand assets package including:</p>
+                    <ul>
+                        <li>Logo files (PNG, SVG, EPS)</li>
+                        <li>Brand colors palette</li>
+                        <li>Typography guidelines</li>
+                        <li>Brand usage guidelines</li>
+                    </ul>
+                    <div class="mt-4">
+                        <button class="btn btn-primary w-100" onclick="downloadAsset('brand-assets.zip')">
+                            <i class="fas fa-download me-2"></i>Download All (45 MB)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Company Info -->
+                <div class="col-lg-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="200">
+                    <div class="mb-4">
+                        <a class="navbar-brand fw-bold fs-3 mb-3 d-inline-block" href="#">
+                            <i class="fas fa-rocket text-primary me-2"></i>
+                            SaaSPro <span class="text-primary">Ultra</span>
+                        </a>
+                        <p class="text-muted mb-4">
+                            Empowering businesses with AI-driven SaaS solutions since 2020. 
+                            Join thousands of companies that trust us.
+                        </p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-light rounded-circle">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="400">
+                    <div class="footer-links">
+                        <h6>Product</h6>
+                        <a href="features.html">Features</a>
+                        <a href="pricing.html">Pricing</a>
+                        <a href="integrations.html">Integrations</a>
+                        <a href="dashboard.html">Dashboard</a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="600">
+                    <div class="footer-links">
+                        <h6>Resources</h6>
+                        <a href="documentation.html">Documentation</a>
+                        <a href="help.html">Help Center</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Community</a>
+                    </div>
+                </div>
+
+                <!-- Company -->
+                <div class="col-lg-2 col-md-4" 
+                     data-aos="fade-up" 
+                     data-aos-delay="800">
+                    <div class="footer-links">
+                        <h6>Company</h6>
+                        <a href="about.html">About Us</a>
+                        <a href="careers.html">Careers</a>
+                        <a href="press.html">Press</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-2" 
+                     data-aos="fade-up" 
+                     data-aos-delay="1000">
+                    <div class="footer-links">
+                        <h6>Contact</h6>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-envelope me-2"></i> hello@saaspro.com
+                        </p>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-phone me-2"></i> +1 (555) 123-4567
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-5 opacity-25">
+
+            <!-- Bottom Footer -->
+             <!-- Theme Switcher -->
+            <div class="theme-switcher-bottom">
+                <button class="btn theme-btn-floating" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon d-none"></i>
+                </button>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-muted">
+                        © 2025 SaaSPro Ultra. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex flex-wrap justify-content-center justify-content-md-end gap-3">
+                        <a href="terms.html" class="text-muted text-decoration-none small">Privacy Policy</a>
+                        <a href="terms.html" class="text-muted text-decoration-none small">Terms of Service</a>
+                        <a href="terms.html" class="text-muted text-decoration-none small">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Assistant -->
+    <div class="ai-assistant">
+        <button class="btn btn-primary ai-btn" id="aiToggleBtn">
+            <i class="fas fa-robot"></i> AI Assistant
+        </button>
+        <div class="ai-chat-window" id="aiChatWindow">
+            <div class="ai-chat-header">
+                <div class="d-flex align-items-center">
+                    <div class="ai-avatar bg-primary rounded-circle p-2 me-3">
+                        <i class="fas fa-robot text-white"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0">AI Assistant</h6>
+                        <small class="text-muted">Online</small>
+                    </div>
+                </div>
+                <button class="btn btn-sm text-muted ai-close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="ai-chat-body" id="aiChatBody">
+                <div class="ai-message ai-bot">
+                    <p>Hello! I'm your AI assistant. How can I help you today?</p>
+                </div>
+            </div>
+            <div class="ai-chat-input">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Type your message..." id="aiInput">
+                    <button class="btn btn-primary" id="aiSendBtn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-http.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="assets/js/modules/theme-switcher.js"></script>
+    <script src="assets/js/modules/search-system.js"></script>
+    <script src="assets/js/modules/ai-assistant.js"></script>
+    <script src="assets/js/modules/animation-manager.js"></script>
+    <script src="assets/js/modules/navigation-manager.js"></script>
+    <script src="assets/js/modules/form-manager.js"></script>
+    <script src="assets/js/modules/cookie-manager.js"></script>
+    <script src="assets/js/modules/documentation.js"></script>
+    <script src="assets/js/modules/help-center.js"></script>
+    <script src="assets/js/modules/dashboard.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

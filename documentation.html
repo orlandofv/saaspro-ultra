@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <title>Documentation | SaaSPro Ultra</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="assets/css/style.css">    
+    <link rel="stylesheet" href="assets/css/documentation.css">
+        
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <div class="spinner-border" style="width: 4rem; height: 4rem; color: #4361ee;" role="status"></div>
+            <div class="mt-4">
+                <h3 class="fw-bold" style="color: #4361ee;">SaaSPro Ultra</h3>
+                <p class="text-muted mt-2">Loading Premium Experience...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-rocket text-primary me-2"></i>
+                SaaSPro <span class="text-primary">Ultra</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="integrations.html">Integrations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                </ul>
+                
+                <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-outline-light">Sign In</a>
+                    <a href="#" class="btn btn-primary">Start Free Trial</a>
+                </div>
+
+                <div class="search-container ms-3">
+                    <button class="btn btn-outline-light search-toggle" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    
+                    <!-- Search Overlay -->
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-modal">
+                            <div class="search-header">
+                                <h5>Search SaaSPro</h5>
+                                <button class="btn-close btn-close-white" id="closeSearch"></button>
+                            </div>
+                            
+                            <div class="search-input-container">
+                                <input type="text" 
+                                    class="form-control form-control-lg" 
+                                    placeholder="Search features, pricing, docs..."
+                                    id="searchInput">
+                                <button class="btn btn-primary" id="searchButton">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Search Results -->
+                            <div class="search-results" id="searchResults">
+                                <div class="search-suggestions">
+                                    <h6>Popular Searches:</h6>
+                                    <div class="suggestion-tags">
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="pricing">Pricing Plans</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="AI features">AI Features</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="dashboard">Dashboard Demo</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="integrations">Integrations</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="support">Customer Support</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Results will appear here -->
+                                <div class="results-list mt-4" id="resultsList"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Documentation Container -->
+    <div class="docs-container">
+        <!-- Sidebar -->
+        <aside class="docs-sidebar">
+            <div class="sidebar-header">
+                <h5><i class="fas fa-book me-2"></i>Documentation</h5>
+                <div class="search-box">
+                    <input type="text" placeholder="Search docs..." id="docsSearch">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+            
+            <div class="sidebar-menu">
+                <div class="menu-section">
+                    <h6>Getting Started</h6>
+                    <ul>
+                        <li><a href="#introduction" class="active"><i class="fas fa-play-circle"></i> Introduction</a></li>
+                        <li><a href="#quick-start"><i class="fas fa-bolt"></i> Quick Start</a></li>
+                        <li><a href="#installation"><i class="fas fa-download"></i> Installation</a></li>
+                        <li><a href="#authentication"><i class="fas fa-key"></i> Authentication</a></li>
+                    </ul>
+                </div>
+                
+                <div class="menu-section">
+                    <h6>Core Features</h6>
+                    <ul>
+                        <li><a href="#ai-automation"><i class="fas fa-robot"></i> AI Automation</a></li>
+                        <li><a href="#analytics"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                        <li><a href="#integrations"><i class="fas fa-plug"></i> Integrations</a></li>
+                        <li><a href="#workflows"><i class="fas fa-project-diagram"></i> Workflows</a></li>
+                    </ul>
+                </div>
+                
+                <div class="menu-section">
+                    <h6>API Reference</h6>
+                    <ul>
+                        <li><a href="#api-overview"><i class="fas fa-code"></i> API Overview</a></li>
+                        <li><a href="#authentication-api"><i class="fas fa-user-lock"></i> Authentication</a></li>
+                        <li><a href="#endpoints"><i class="fas fa-server"></i> Endpoints</a></li>
+                        <li><a href="#webhooks"><i class="fas fa-bell"></i> Webhooks</a></li>
+                    </ul>
+                </div>
+                
+                <div class="menu-section">
+                    <h6>Guides</h6>
+                    <ul>
+                        <li><a href="#best-practices"><i class="fas fa-star"></i> Best Practices</a></li>
+                        <li><a href="#troubleshooting"><i class="fas fa-wrench"></i> Troubleshooting</a></li>
+                        <li><a href="#security"><i class="fas fa-shield-alt"></i> Security</a></li>
+                        <li><a href="#migration"><i class="fas fa-exchange-alt"></i> Migration</a></li>
+                    </ul>
+                </div>
+                
+                <div class="menu-section">
+                    <h6>Resources</h6>
+                    <ul>
+                        <li><a href="#faq"><i class="fas fa-question-circle"></i> FAQ</a></li>
+                        <li><a href="#changelog"><i class="fas fa-history"></i> Changelog</a></li>
+                        <li><a href="#examples"><i class="fas fa-code"></i> Code Examples</a></li>
+                        <li><a href="#support"><i class="fas fa-life-ring"></i> Support</a></li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="docs-content">
+            <!-- Hero -->
+            <section class="docs-hero" data-aos="fade-up">
+                <h1 class="display-3 fw-900 mb-4">Documentation</h1>
+                <p class="lead mb-5">Everything you need to build with SaaSPro Ultra's AI automation platform</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-value">500+</div>
+                        <div class="stat-label">API Endpoints</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">95%</div>
+                        <div class="stat-label">Code Coverage</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-label">Updated</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Links -->
+            <div class="quick-links" data-aos="fade-up" data-aos-delay="200">
+                <div class="row g-4">
+                    <div class="col-md-3">
+                        <a href="#quick-start" class="quick-link">
+                            <div class="link-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h6>Quick Start</h6>
+                            <p class="small">Get started in 5 minutes</p>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="#api-overview" class="quick-link">
+                            <div class="link-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h6>API Reference</h6>
+                            <p class="small">Complete API docs</p>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="#examples" class="quick-link">
+                            <div class="link-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h6>Examples</h6>
+                            <p class="small">Real-world examples</p>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="#faq" class="quick-link">
+                            <div class="link-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <h6>FAQ</h6>
+                            <p class="small">Common questions</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Sections -->
+            <div class="docs-sections">
+                <!-- Introduction -->
+                <section id="introduction" class="docs-section" data-aos="fade-up">
+                    <h2 class="section-title">
+                        <i class="fas fa-play-circle me-2"></i>
+                        Introduction to SaaSPro Ultra
+                    </h2>
+                    <p class="lead">Welcome to SaaSPro Ultra - the AI-powered automation platform for modern businesses.</p>
+                    
+                    <div class="feature-highlights">
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                    <h5>AI-Powered</h5>
+                                    <p>Intelligent automation that learns from your workflows</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-bolt"></i>
+                                    </div>
+                                    <h5>Real-time</h5>
+                                    <p>Process data and trigger actions instantly</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <h5>Secure</h5>
+                                    <p>Enterprise-grade security and compliance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h4 class="mt-5">What You Can Build</h4>
+                    <p>SaaSPro Ultra enables you to automate complex business processes, integrate with 500+ services, and gain actionable insights through AI analytics.</p>
+                    
+                    <div class="info-box">
+                        <h5><i class="fas fa-lightbulb me-2"></i>Prerequisites</h5>
+                        <ul>
+                            <li>Basic understanding of APIs and webhooks</li>
+                            <li>A SaaSPro Ultra account (free trial available)</li>
+                            <li>Your preferred programming language (we support all major languages)</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Quick Start -->
+                <section id="quick-start" class="docs-section" data-aos="fade-up">
+                    <h2 class="section-title">
+                        <i class="fas fa-bolt me-2"></i>
+                        Quick Start Guide
+                    </h2>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h5>Create Your Account</h5>
+                                <p>Sign up for a free account at <a href="#">saaspro.com</a>. No credit card required for the 14-day trial.</p>
+                                <pre><code class="language-bash"># Using our CLI tool
+$ npm install -g saaspro-cli
+$ saaspro login
+</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h5>Get Your API Key</h5>
+                                <p>Navigate to Settings → API Keys and generate a new key. Keep this secure!</p>
+                                <pre><code class="language-javascript">// Initialize the SDK
+import SaaSPro from 'saaspro-sdk';
+
+const client = new SaaSPro({
+    apiKey: 'your_api_key_here',
+    environment: 'production' // or 'sandbox'
+});</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h5>Create Your First Automation</h5>
+                                <p>Set up a simple workflow using our visual editor or via API.</p>
+                                <pre><code class="language-javascript">// Create a workflow
+const workflow = await client.workflows.create({
+    name: 'Customer Onboarding',
+    trigger: 'new_customer',
+    actions: [
+        {
+            type: 'send_email',
+            template: 'welcome_email',
+            recipient: '{{customer.email}}'
+        }
+    ]
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- API Reference -->
+                <section id="api-overview" class="docs-section" data-aos="fade-up">
+                    <h2 class="section-title">
+                        <i class="fas fa-code me-2"></i>
+                        API Reference
+                    </h2>
+                    
+                    <div class="api-info">
+                        <div class="row g-4">
+                            <div class="col-md-8">
+                                <h4>Base URL</h4>
+                                <div class="code-block">
+                                    <code>https://api.saaspro.com/v1</code>
+                                </div>
+                                
+                                <h4 class="mt-4">Authentication</h4>
+                                <p>All API requests require authentication via API key in the header:</p>
+                                <pre><code class="language-http">Authorization: Bearer YOUR_API_KEY</code></pre>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="status-card">
+                                    <h5>API Status</h5>
+                                    <div class="status-indicator online">
+                                        <i class="fas fa-circle"></i>
+                                        All Systems Operational
+                                    </div>
+                                    <p class="small mt-2">Last updated: 2 minutes ago</p>
+                                    <a href="#" class="btn btn-sm btn-outline-light w-100 mt-3">
+                                        View Status History
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h4 class="mt-5">Endpoints</h4>
+                    <div class="endpoints-table">
+                        <div class="endpoint">
+                            <div class="endpoint-method get">GET</div>
+                            <div class="endpoint-path">/workflows</div>
+                            <div class="endpoint-desc">List all workflows</div>
+                            <button class="btn btn-sm btn-outline-light" data-toggle="example" data-endpoint="get-workflows">
+                                Example
+                            </button>
+                        </div>
+                        
+                        <div class="endpoint">
+                            <div class="endpoint-method post">POST</div>
+                            <div class="endpoint-path">/workflows</div>
+                            <div class="endpoint-desc">Create a workflow</div>
+                            <button class="btn btn-sm btn-outline-light" data-toggle="example" data-endpoint="create-workflow">
+                                Example
+                            </button>
+                        </div>
+                        
+                        <div class="endpoint">
+                            <div class="endpoint-method put">PUT</div>
+                            <div class="endpoint-path">/workflows/{id}</div>
+                            <div class="endpoint-desc">Update a workflow</div>
+                            <button class="btn btn-sm btn-outline-light" data-toggle="example" data-endpoint="update-workflow">
+                                Example
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Code Examples -->
+                <section id="examples" class="docs-section" data-aos="fade-up">
+                    <h2 class="section-title">
+                        <i class="fas fa-laptop-code me-2"></i>
+                        Code Examples
+                    </h2>
+                    
+                    <div class="examples-tabs">
+                        <div class="nav nav-tabs" id="examplesTab" role="tablist">
+                            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#javascript">
+                                <i class="fab fa-js me-2"></i>JavaScript
+                            </button>
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#python">
+                                <i class="fab fa-python me-2"></i>Python
+                            </button>
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#curl">
+                                <i class="fas fa-terminal me-2"></i>cURL
+                            </button>
+                        </div>
+                        
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="javascript">
+                                <pre><code class="language-javascript">// JavaScript SDK Example
+import SaaSPro from 'saaspro-sdk';
+
+const client = new SaaSPro({
+    apiKey: process.env.SAASPRO_API_KEY
+});
+
+// Create a new automation
+async function createAutomation() {
+    try {
+        const automation = await client.automations.create({
+            name: 'Customer Welcome Flow',
+            trigger: {
+                type: 'customer.created',
+                conditions: {
+                    plan: 'premium'
+                }
+            },
+            actions: [
+                {
+                    type: 'email.send',
+                    template: 'welcome_premium',
+                    to: '{{customer.email}}'
+                },
+                {
+                    type: 'slack.send',
+                    channel: '#new-customers',
+                    message: 'New premium customer: {{customer.name}}'
+                }
+            ]
+        });
+        
+        console.log('Automation created:', automation.id);
+    } catch (error) {
+        console.error('Error:', error);
+    }
+}</code></pre>
+                            </div>
+                            
+                            <div class="tab-pane fade" id="python">
+                                <pre><code class="language-python"># Python SDK Example
+from saaspro import Client
+
+client = Client(api_key="your_api_key")
+
+# Create a data pipeline
+pipeline = client.pipelines.create(
+    name="Daily Sales Report",
+    schedule="0 9 * * *",  # 9 AM daily
+    steps=[
+        {
+            "type": "data.fetch",
+            "source": "salesforce",
+            "query": "SELECT * FROM Sales WHERE date = TODAY"
+        },
+        {
+            "type": "transform",
+            "operations": ["aggregate", "format"]
+        },
+        {
+            "type": "report.send",
+            "recipients": ["team@company.com"],
+            "format": "pdf"
+        }
+    ]
+)
+
+print(f"Pipeline created: {pipeline['id']}")</code></pre>
+                            </div>
+                            
+                            <div class="tab-pane fade" id="curl">
+                                <pre><code class="language-bash"># cURL Examples
+
+# List all workflows
+curl -X GET \
+  https://api.saaspro.com/v1/workflows \
+  -H "Authorization: Bearer YOUR_API_KEY"
+
+# Create a new webhook
+curl -X POST \
+  https://api.saaspro.com/v1/webhooks \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "Stripe Payment",
+    "url": "https://your-app.com/webhooks/stripe",
+    "events": ["payment.succeeded", "payment.failed"],
+    "secret": "your_webhook_secret"
+  }'</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FAQ -->
+                <section id="faq" class="docs-section" data-aos="fade-up">
+                    <h2 class="section-title">
+                        <i class="fas fa-question-circle me-2"></i>
+                        Frequently Asked Questions
+                    </h2>
+                    
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How long does it take to set up?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show">
+                                <div class="accordion-body">
+                                    Most users can set up their first automation in under 10 minutes using our visual workflow builder. For complex integrations, our documentation and examples make it easy to get started.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    What languages do you support?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    We provide official SDKs for JavaScript/Node.js, Python, Java, and Go. Our REST API can be used with any language that can make HTTP requests. Community SDKs are also available for Ruby, PHP, and C#.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Is there a rate limit?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse">
+                                <div class="accordion-body">
+                                    Yes, we implement rate limits to ensure platform stability. Free tier: 100 requests/minute. Professional: 1,000 requests/minute. Enterprise: Custom limits based on your needs.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Feedback Section -->
+            <section class="feedback-section" data-aos="fade-up">
+                <div class="feedback-card">
+                    <h4>Was this documentation helpful?</h4>
+                    <div class="feedback-buttons">
+                        <button class="btn btn-outline-light feedback-btn" data-rating="yes">
+                            <i class="fas fa-thumbs-up me-2"></i>Yes
+                        </button>
+                        <button class="btn btn-outline-light feedback-btn" data-rating="no">
+                            <i class="fas fa-thumbs-down me-2"></i>No
+                        </button>
+                    </div>
+                    <p class="small text-muted mt-3">Help us improve our documentation</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Theme Switcher -->
+    <div class="theme-switcher-bottom">
+        <button class="btn theme-btn-floating" id="themeToggle">
+            <i class="fas fa-sun"></i>
+            <i class="fas fa-moon d-none"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-http.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="assets/js/modules/theme-switcher.js"></script>
+    <script src="assets/js/modules/search-system.js"></script>
+    <script src="assets/js/modules/ai-assistant.js"></script>
+    <script src="assets/js/modules/animation-manager.js"></script>
+    <script src="assets/js/modules/navigation-manager.js"></script>
+    <script src="assets/js/modules/form-manager.js"></script>
+    <script src="assets/js/modules/cookie-manager.js"></script>
+    <script src="assets/js/modules/documentation.js"></script>
+    <script src="assets/js/modules/help-center.js"></script>
+    <script src="assets/js/modules/dashboard.js"></script>
+    <script src="assets/js/main.js"></script> 
+
+</body>
+</html>

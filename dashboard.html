@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <title>Dashboard | SaaSPro Ultra</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="assets/css/style.css">    
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+        
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <div class="spinner-border" style="width: 4rem; height: 4rem; color: #4361ee;" role="status"></div>
+            <div class="mt-4">
+                <h3 class="fw-bold" style="color: #4361ee;">SaaSPro Ultra</h3>
+                <p class="text-muted mt-2">Loading Premium Experience...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-rocket text-primary me-2"></i>
+                SaaSPro <span class="text-primary">Ultra</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="integrations.html">Integrations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                </ul>
+                
+                <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-outline-light">Sign In</a>
+                    <a href="#" class="btn btn-primary">Start Free Trial</a>
+                </div>
+
+                <div class="search-container ms-3">
+                    <button class="btn btn-outline-light search-toggle" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    
+                    <!-- Search Overlay -->
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-modal">
+                            <div class="search-header">
+                                <h5>Search SaaSPro</h5>
+                                <button class="btn-close btn-close-white" id="closeSearch"></button>
+                            </div>
+                            
+                            <div class="search-input-container">
+                                <input type="text" 
+                                    class="form-control form-control-lg" 
+                                    placeholder="Search features, pricing, docs..."
+                                    id="searchInput">
+                                <button class="btn btn-primary" id="searchButton">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Search Results -->
+                            <div class="search-results" id="searchResults">
+                                <div class="search-suggestions">
+                                    <h6>Popular Searches:</h6>
+                                    <div class="suggestion-tags">
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="pricing">Pricing Plans</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="AI features">AI Features</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="dashboard">Dashboard Demo</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="integrations">Integrations</span>
+                                        <span class="badge bg-light text-dark me-2 mb-2" data-search="support">Customer Support</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Results will appear here -->
+                                <div class="results-list mt-4" id="resultsList"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+ <!-- Dashboard Container -->
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-header">
+                <h5><i class="fas fa-tachometer-alt me-2"></i>Dashboard</h5>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+            
+            <div class="sidebar-menu">
+                <a href="#" class="menu-item active">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Analytics</span>
+                    <span class="menu-badge">New</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-cogs"></i>
+                    <span>Automations</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-users"></i>
+                    <span>Team</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-database"></i>
+                    <span>Data Sources</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Reports</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-plug"></i>
+                    <span>Integrations</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+            
+            <div class="sidebar-footer">
+                <div class="upgrade-card">
+                    <h6>Pro Plan</h6>
+                    <p class="small text-muted">5/50 automations used</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-primary" style="width: 10%"></div>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-light w-100">Upgrade</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <h1 class="dashboard-title">AI Analytics Dashboard</h1>
+                    <p class="dashboard-subtitle">Real-time insights and performance metrics</p>
+                </div>
+                <div class="header-right">
+                    <div class="date-picker">
+                        <button class="btn btn-outline-light">
+                            <i class="fas fa-calendar me-2"></i>
+                            Last 30 Days
+                            <i class="fas fa-chevron-down ms-2"></i>
+                        </button>
+                    </div>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-plus me-2"></i>New Report
+                    </button>
+                </div>
+            </header>
+
+            <!-- Stats Overview -->
+            <div class="stats-overview">
+                <div class="row g-4">
+                    <div class="col-xl-3 col-md-6">
+                        <div class="stat-card" data-aos="fade-up">
+                            <div class="stat-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-value" id="revenueValue">$124,580</h3>
+                                <p class="stat-label">Total Revenue</p>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up me-1"></i>12.5% increase
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-3 col-md-6">
+                        <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-value" id="usersValue">2,847</h3>
+                                <p class="stat-label">Active Users</p>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up me-1"></i>8.2% increase
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-3 col-md-6">
+                        <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="stat-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-value" id="automationsValue">1,245</h3>
+                                <p class="stat-label">Active Automations</p>
+                                <div class="stat-change negative">
+                                    <i class="fas fa-arrow-down me-1"></i>2.1% decrease
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-3 col-md-6">
+                        <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                            <div class="stat-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-value" id="savingsValue">$45,230</h3>
+                                <p class="stat-label">Cost Savings</p>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up me-1"></i>18.7% increase
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-section">
+                <div class="row g-4">
+                    <!-- Revenue Chart -->
+                    <div class="col-xl-8">
+                        <div class="chart-card" data-aos="fade-up">
+                            <div class="chart-header">
+                                <h5>Revenue Analytics</h5>
+                                <div class="chart-controls">
+                                    <button class="btn-chart-control active" data-period="month">Monthly</button>
+                                    <button class="btn-chart-control" data-period="quarter">Quarterly</button>
+                                    <button class="btn-chart-control" data-period="year">Yearly</button>
+                                </div>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="revenueChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Performance Metrics -->
+                    <div class="col-xl-4">
+                        <div class="chart-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="chart-header">
+                                <h5>Performance Metrics</h5>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="performanceChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- User Activity -->
+                    <div class="col-xl-6">
+                        <div class="chart-card" data-aos="fade-up">
+                            <div class="chart-header">
+                                <h5>User Activity</h5>
+                                <div class="chart-controls">
+                                    <button class="btn-chart-control active" data-metric="sessions">Sessions</button>
+                                    <button class="btn-chart-control" data-metric="duration">Duration</button>
+                                </div>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="activityChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Automation Distribution -->
+                    <div class="col-xl-6">
+                        <div class="chart-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="chart-header">
+                                <h5>Automation Distribution</h5>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="automationChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Data Tables & Insights -->
+            <div class="data-section">
+                <div class="row g-4">
+                    <!-- Recent Activity -->
+                    <div class="col-xl-8">
+                        <div class="data-card" data-aos="fade-up">
+                            <div class="data-header">
+                                <h5>Recent Activity</h5>
+                                <a href="#" class="btn btn-sm btn-outline-light">View All</a>
+                            </div>
+                            <div class="data-body">
+                                <div class="table-responsive">
+                                    <table class="table table-hover">
+                                        <thead>
+                                            <tr>
+                                                <th>User</th>
+                                                <th>Action</th>
+                                                <th>Time</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=30&h=30&fit=crop&crop=face" 
+                                                             class="user-avatar" alt="User">
+                                                        <div>
+                                                            <strong>Michael Chen</strong>
+                                                            <small class="d-block text-muted">michael@company.com</small>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>Created new automation</td>
+                                                <td>5 min ago</td>
+                                                <td><span class="badge bg-success">Success</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&w=150&h=150&fit=crop&crop=face" 
+                                                             class="user-avatar" alt="User">
+                                                        <div>
+                                                            <strong>Sarah Johnson</strong>
+                                                            <small class="d-block text-muted">sarah@company.com</small>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>Updated data source</td>
+                                                <td>15 min ago</td>
+                                                <td><span class="badge bg-warning">Pending</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&w=30&h=30&fit=crop&crop=face" 
+                                                             class="user-avatar" alt="User">
+                                                        <div>
+                                                            <strong>Emma Rodriguez</strong>
+                                                            <small class="d-block text-muted">emma@company.com</small>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>Ran AI analysis</td>
+                                                <td>1 hour ago</td>
+                                                <td><span class="badge bg-success">Success</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&w=30&h=30&fit=crop&crop=face" 
+                                                             class="user-avatar" alt="User">
+                                                        <div>
+                                                            <strong>David Wilson</strong>
+                                                            <small class="d-block text-muted">david@company.com</small>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>Exported report</td>
+                                                <td>2 hours ago</td>
+                                                <td><span class="badge bg-info">In Progress</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AI Insights -->
+                    <div class="col-xl-4">
+                        <div class="data-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="data-header">
+                                <h5><i class="fas fa-brain me-2"></i>AI Insights</h5>
+                            </div>
+                            <div class="data-body">
+                                <div class="insights-list">
+                                    <div class="insight-item">
+                                        <div class="insight-icon success">
+                                            <i class="fas fa-chart-line"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h6>Revenue Growth Detected</h6>
+                                            <p class="text-muted small">Sales increased by 15% this week. Top performing product: AI Analytics Suite.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="insight-item">
+                                        <div class="insight-icon warning">
+                                            <i class="fas fa-exclamation-triangle"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h6>Anomaly Detected</h6>
+                                            <p class="text-muted small">Unusual drop in user engagement on Tuesday. Recommend investigation.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="insight-item">
+                                        <div class="insight-icon info">
+                                            <i class="fas fa-lightbulb"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h6>Optimization Opportunity</h6>
+                                            <p class="text-muted small">Automation #245 could be optimized to save additional 2.3 hours weekly.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="insight-item">
+                                        <div class="insight-icon primary">
+                                            <i class="fas fa-rocket"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h6>Trend Prediction</h6>
+                                            <p class="text-muted small">Based on current growth, you'll reach 3,000 users by next month.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="actions-section">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="data-card" data-aos="fade-up">
+                            <div class="data-header">
+                                <h5>Quick Actions</h5>
+                            </div>
+                            <div class="data-body">
+                                <div class="quick-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-plus"></i>
+                                        <span>New Automation</span>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-chart-bar"></i>
+                                        <span>Generate Report</span>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-robot"></i>
+                                        <span>AI Analysis</span>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-share-alt"></i>
+                                        <span>Share Dashboard</span>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i>
+                                        <span>Export Data</span>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-cog"></i>
+                                        <span>Settings</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- System Status -->
+            <div class="status-section">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="data-card" data-aos="fade-up">
+                            <div class="data-header">
+                                <h5>System Status</h5>
+                                <div class="status-badge online">
+                                    <i class="fas fa-circle"></i>
+                                    All Systems Operational
+                                </div>
+                            </div>
+                            <div class="data-body">
+                                <div class="status-grid">
+                                    <div class="status-item">
+                                        <div class="status-icon online">
+                                            <i class="fas fa-server"></i>
+                                        </div>
+                                        <div>
+                                            <h6>API Service</h6>
+                                            <p class="text-muted small">Response time: 42ms</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="status-item">
+                                        <div class="status-icon online">
+                                            <i class="fas fa-database"></i>
+                                        </div>
+                                        <div>
+                                            <h6>Database</h6>
+                                            <p class="text-muted small">99.9% uptime</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="status-item">
+                                        <div class="status-icon warning">
+                                            <i class="fas fa-robot"></i>
+                                        </div>
+                                        <div>
+                                            <h6>AI Engine</h6>
+                                            <p class="text-muted small">High load detected</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="status-item">
+                                        <div class="status-icon online">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </div>
+                                        <div>
+                                            <h6>Data Sync</h6>
+                                            <p class="text-muted small">Last sync: 2 min ago</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- Theme Switcher -->
+    <div class="theme-switcher-bottom">
+        <button class="btn theme-btn-floating" id="themeToggle">
+            <i class="fas fa-sun"></i>
+            <i class="fas fa-moon d-none"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-http.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="assets/js/modules/theme-switcher.js"></script>
+    <script src="assets/js/modules/search-system.js"></script>
+    <script src="assets/js/modules/ai-assistant.js"></script>
+    <script src="assets/js/modules/animation-manager.js"></script>
+    <script src="assets/js/modules/navigation-manager.js"></script>
+    <script src="assets/js/modules/form-manager.js"></script>
+    <script src="assets/js/modules/cookie-manager.js"></script>
+    <script src="assets/js/modules/documentation.js"></script>
+    <script src="assets/js/modules/help-center.js"></script>
+    <script src="assets/js/modules/dashboard.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

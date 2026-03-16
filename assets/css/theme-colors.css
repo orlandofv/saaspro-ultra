@@ -1,0 +1,142 @@
+/* Enhanced Color System */
+:root {
+    /* Dark Theme Colors */
+    --dark-bg-primary: #0f172a;
+    --dark-bg-secondary: #1e293b;
+    --dark-text-primary: #f8fafc;
+    --dark-text-secondary: #cbd5e1;
+    --dark-text-muted: #94a3b8;
+    --dark-border: rgba(255, 255, 255, 0.1);
+    
+    /* Light Theme Colors */
+    --light-bg-primary: #ffffff;
+    --light-bg-secondary: #f8fafc;
+    --light-text-primary: #1e293b;
+    --light-text-secondary: #475569;
+    --light-text-muted: #64748b;
+    --light-border: rgba(0, 0, 0, 0.1);
+    
+    /* Brand Colors */
+    --primary-color: #4361ee;
+    --primary-light: rgba(67, 97, 238, 0.1);
+    --secondary-color: #7209b7;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+    --info-color: #0ea5e9;
+}
+
+.dark-mode {
+    background-color: var(--dark-bg-primary);
+    color: var(--dark-text-primary);
+}
+
+.dark-mode .text-muted {
+    color: var(--dark-text-muted) !important;
+}
+
+.dark-mode .bg-light {
+    background-color: var(--dark-bg-secondary) !important;
+}
+
+.dark-mode .border {
+    border-color: var(--dark-border) !important;
+}
+
+.dark-mode .form-control {
+    background-color: var(--dark-bg-secondary);
+    border-color: var(--dark-border);
+    color: var(--dark-text-primary);
+}
+
+.light-mode {
+    background-color: var(--light-bg-primary);
+    color: var(--light-text-primary);
+}
+
+.light-mode .text-muted {
+    color: var(--light-text-muted) !important;
+}
+
+.light-mode .bg-dark {
+    background-color: var(--light-bg-secondary) !important;
+}
+
+.light-mode .border {
+    border-color: var(--light-border) !important;
+}
+
+.light-mode .form-control {
+    background-color: var(--light-bg-secondary);
+    border-color: var(--light-border);
+    color: var(--light-text-primary);
+}
+
+/* Ensure text visibility */
+.light-mode h1, 
+.light-mode h2, 
+.light-mode h3, 
+.light-mode h4, 
+.light-mode h5, 
+.light-mode h6 {
+    color: var(--light-text-primary);
+}
+
+.light-mode p {
+    color: var(--light-text-secondary);
+}
+
+/* Fix for badges */
+.light-mode .badge {
+    background-color: var(--primary-light) !important;
+    color: var(--primary-color) !important;
+    border-color: rgba(67, 97, 238, 0.3) !important;
+}
+
+/* Fix for cards */
+.light-mode .glass-card {
+    background: rgba(0, 0, 0, 0.02);
+    border-color: var(--light-border);
+}
+
+/* Fix for footer */
+.light-mode footer {
+    background: linear-gradient(135deg, var(--light-bg-secondary) 0%, var(--light-bg-primary) 100%);
+    color: var(--light-text-secondary);
+}
+
+.light-mode footer a {
+    color: var(--light-text-muted);
+}
+
+.light-mode footer a:hover {
+    color: var(--primary-color);
+}
+
+/* Fix for AI Assistant */
+.light-mode .ai-chat-window {
+    background: var(--light-bg-primary);
+    border-color: var(--light-border);
+    color: var(--light-text-primary);
+}
+
+.light-mode .ai-chat-window .text-muted {
+    color: var(--light-text-muted) !important;
+}
+
+/* Enhanced shadows for light mode */
+.light-mode .shadow-lg {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Button fixes for light mode */
+.light-mode .btn-outline-light {
+    color: var(--light-text-primary);
+    border-color: var(--light-border);
+}
+
+.light-mode .btn-outline-light:hover {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}

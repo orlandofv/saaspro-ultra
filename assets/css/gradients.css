@@ -1,0 +1,495 @@
+/* gradients.css - Gradient styles for NexusFlow AI */
+
+/* Background Gradients */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+}
+
+.bg-gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+}
+
+.bg-gradient-success {
+    background: linear-gradient(135deg, var(--success), #34d399);
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(135deg, var(--warning), #fbbf24);
+}
+
+.bg-gradient-danger {
+    background: linear-gradient(135deg, var(--danger), #f87171);
+}
+
+.bg-gradient-info {
+    background: linear-gradient(135deg, var(--info), #60a5fa);
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.bg-gradient-light {
+    background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+}
+
+/* Animated Background Gradients */
+.bg-gradient-animated {
+    background: linear-gradient(-45deg, 
+        var(--primary), 
+        var(--primary-light), 
+        var(--secondary), 
+        var(--accent));
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+}
+
+.bg-gradient-rainbow {
+    background: linear-gradient(90deg, 
+        #4361ee, 
+        #3a0ca3, 
+        #7209b7, 
+        #f72585, 
+        #4cc9f0, 
+        #4361ee);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+}
+
+.bg-gradient-sunset {
+    background: linear-gradient(135deg, 
+        #f72585, 
+        #b5179e, 
+        #7209b7, 
+        #560bad, 
+        #480ca8, 
+        #3a0ca3);
+}
+
+.bg-gradient-ocean {
+    background: linear-gradient(135deg, 
+        #4361ee, 
+        #3a86ff, 
+        #4cc9f0, 
+        #38bdf8, 
+        #0ea5e9);
+}
+
+.bg-gradient-forest {
+    background: linear-gradient(135deg, 
+        #10b981, 
+        #059669, 
+        #047857, 
+        #065f46, 
+        #064e3b);
+}
+
+.bg-gradient-fire {
+    background: linear-gradient(135deg, 
+        #f59e0b, 
+        #ea580c, 
+        #dc2626, 
+        #b91c1c, 
+        #991b1b);
+}
+
+/* Text Gradients */
+.text-gradient-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.text-gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.text-gradient-rainbow {
+    background: linear-gradient(90deg, 
+        #4361ee, 
+        #3a0ca3, 
+        #7209b7, 
+        #f72585, 
+        #4cc9f0);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 3s ease infinite;
+}
+
+.text-gradient-gold {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b, #d97706);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.text-gradient-silver {
+    background: linear-gradient(135deg, #cbd5e1, #94a3b8, #64748b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Border Gradients */
+.border-gradient-primary {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--bg-primary), var(--bg-primary)) padding-box,
+                linear-gradient(135deg, var(--primary), var(--primary-light)) border-box;
+}
+
+.border-gradient-secondary {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--bg-primary), var(--bg-primary)) padding-box,
+                linear-gradient(135deg, var(--secondary), var(--accent)) border-box;
+}
+
+.border-gradient-rainbow {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--bg-primary), var(--bg-primary)) padding-box,
+                linear-gradient(90deg, 
+                    #4361ee, 
+                    #3a0ca3, 
+                    #7209b7, 
+                    #f72585, 
+                    #4cc9f0) border-box;
+    animation: gradientShift 3s ease infinite;
+}
+
+/* Button Gradients */
+.btn-gradient-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border: none;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-gradient-primary:hover {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    transform: translateY(-2px);
+}
+
+.btn-gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+    border: none;
+    color: white;
+}
+
+.btn-gradient-secondary:hover {
+    background: linear-gradient(135deg, var(--accent), var(--secondary));
+    transform: translateY(-2px);
+}
+
+.btn-gradient-rainbow {
+    background: linear-gradient(90deg, 
+        #4361ee, 
+        #3a0ca3, 
+        #7209b7, 
+        #f72585, 
+        #4cc9f0);
+    background-size: 300% 300%;
+    border: none;
+    color: white;
+    animation: gradientShift 3s ease infinite;
+}
+
+.btn-gradient-rainbow:hover {
+    animation: gradientShift 1s ease infinite;
+    transform: translateY(-2px);
+}
+
+/* Card Gradients */
+.card-gradient-primary {
+    background: linear-gradient(135deg, 
+        rgba(67, 97, 238, 0.1), 
+        rgba(76, 201, 240, 0.05));
+    border: 1px solid rgba(67, 97, 238, 0.2);
+}
+
+.card-gradient-secondary {
+    background: linear-gradient(135deg, 
+        rgba(114, 9, 183, 0.1), 
+        rgba(247, 37, 133, 0.05));
+    border: 1px solid rgba(114, 9, 183, 0.2);
+}
+
+.card-gradient-dark {
+    background: linear-gradient(135deg, 
+        rgba(30, 41, 59, 0.8), 
+        rgba(15, 23, 42, 0.9));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Shadow Gradients */
+.shadow-gradient-primary {
+    box-shadow: 
+        0 10px 30px rgba(67, 97, 238, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.shadow-gradient-secondary {
+    box-shadow: 
+        0 10px 30px rgba(114, 9, 183, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.shadow-gradient-glow {
+    box-shadow: 
+        0 0 20px rgba(67, 97, 238, 0.3),
+        0 10px 40px rgba(67, 97, 238, 0.2);
+    animation: glowPulse 2s infinite alternate;
+}
+
+/* Gradient Overlays */
+.gradient-overlay-primary {
+    position: relative;
+}
+
+.gradient-overlay-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        rgba(67, 97, 238, 0.2), 
+        rgba(76, 201, 240, 0.1));
+    pointer-events: none;
+}
+
+.gradient-overlay-dark {
+    position: relative;
+}
+
+.gradient-overlay-dark::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        rgba(15, 23, 42, 0.7), 
+        rgba(30, 41, 59, 0.9));
+    pointer-events: none;
+}
+
+/* Gradient Text Shadows */
+.text-shadow-gradient {
+    text-shadow: 
+        0 2px 4px rgba(67, 97, 238, 0.3),
+        0 4px 8px rgba(76, 201, 240, 0.2);
+}
+
+/* Gradient Underlines */
+.underline-gradient {
+    position: relative;
+    display: inline-block;
+}
+
+.underline-gradient::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--primary-light));
+    border-radius: 2px;
+}
+
+.underline-gradient-secondary::after {
+    background: linear-gradient(90deg, var(--secondary), var(--accent));
+}
+
+/* Gradient Icons */
+.icon-gradient-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.icon-gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Gradient Badges */
+.badge-gradient-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white;
+    border: none;
+}
+
+.badge-gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+    color: white;
+    border: none;
+}
+
+/* Gradient Progress Bars */
+.progress-gradient-primary {
+    background: linear-gradient(90deg, 
+        var(--primary), 
+        var(--primary-light), 
+        var(--primary));
+    background-size: 200% 100%;
+    animation: gradientShift 2s ease infinite;
+}
+
+.progress-gradient-rainbow {
+    background: linear-gradient(90deg, 
+        #4361ee, 
+        #3a0ca3, 
+        #7209b7, 
+        #f72585, 
+        #4cc9f0);
+    background-size: 400% 100%;
+    animation: gradientShift 3s ease infinite;
+}
+
+/* Gradient Lists */
+.list-gradient li {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.list-gradient li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.75rem;
+    width: 1rem;
+    height: 1rem;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: 50%;
+}
+
+/* Gradient Separators */
+.separator-gradient {
+    height: 2px;
+    background: linear-gradient(90deg, 
+        transparent, 
+        var(--primary), 
+        var(--primary-light), 
+        transparent);
+    border: none;
+}
+
+.separator-gradient-secondary {
+    height: 2px;
+    background: linear-gradient(90deg, 
+        transparent, 
+        var(--secondary), 
+        var(--accent), 
+        transparent);
+    border: none;
+}
+
+/* Gradient Background Patterns */
+.bg-pattern-gradient {
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(67, 97, 238, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(76, 201, 240, 0.15) 0%, transparent 50%);
+    background-attachment: fixed;
+}
+
+/* Gradient Scrollbar */
+.gradient-scrollbar::-webkit-scrollbar-track {
+    background: linear-gradient(180deg, 
+        var(--bg-secondary), 
+        var(--bg-primary));
+}
+
+.gradient-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, 
+        var(--primary), 
+        var(--primary-light));
+    border-radius: 10px;
+}
+
+/* Gradient Focus Rings */
+.focus-ring-gradient:focus {
+    outline: none;
+    box-shadow: 
+        0 0 0 3px rgba(67, 97, 238, 0.1),
+        0 0 0 6px rgba(76, 201, 240, 0.1);
+}
+
+/* Gradient Transitions */
+.gradient-transition {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    position: relative;
+    overflow: hidden;
+}
+
+.gradient-transition::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.2), 
+        transparent);
+    transition: left 0.5s;
+}
+
+.gradient-transition:hover::before {
+    left: 100%;
+}
+
+/* Responsive Gradients */
+@media (max-width: 768px) {
+    .bg-gradient-animated,
+    .bg-gradient-rainbow {
+        animation-duration: 12s;
+    }
+    
+    .text-gradient-rainbow {
+        animation-duration: 4s;
+    }
+}
+
+/* Print Styles for Gradients */
+@media print {
+    .bg-gradient-primary,
+    .bg-gradient-secondary,
+    .bg-gradient-animated,
+    .bg-gradient-rainbow,
+    .btn-gradient-primary,
+    .btn-gradient-secondary,
+    .btn-gradient-rainbow,
+    .card-gradient-primary,
+    .card-gradient-secondary,
+    .badge-gradient-primary,
+    .badge-gradient-secondary {
+        background: #f1f5f9 !important;
+        color: #1e293b !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        animation: none !important;
+    }
+    
+    .text-gradient-primary,
+    .text-gradient-secondary,
+    .text-gradient-rainbow,
+    .icon-gradient-primary,
+    .icon-gradient-secondary {
+        -webkit-text-fill-color: #1e293b !important;
+        color: #1e293b !important;
+        background: none !important;
+    }
+}
