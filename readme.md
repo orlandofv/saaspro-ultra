@@ -1,6 +1,6 @@
 # SaaSPro Ultra - Premium HTML Template
 
-![SaaSPro Ultra](assets/images/dashboard-3d.png)
+![SaaSPro Ultra](assets/images/dashboard-preview.png)
 
 A premium, enterprise-grade SaaS HTML template with cutting-edge features including dark/light mode, glassmorphism effects, particle animations, AI assistant, and interactive dashboard preview.
 
